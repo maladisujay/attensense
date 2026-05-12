@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+
+# Backend data (local DB + face encodings)
+backend/data/attendance.db
+backend/data/attendance.db-journal
+backend/data/faces/*.npy
+
+# Node / React
+node_modules/
+build/
+.npm/
+.pnp
+.pnp.js
+
+# Logs
+*.log
+npm-debug.log*
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

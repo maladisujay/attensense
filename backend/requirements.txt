@@ -1,0 +1,14 @@
+Flask>=2.2,<3.1
+Flask-Cors>=3.0,<5
+Flask-SQLAlchemy>=3.0,<4
+SQLAlchemy>=2.0,<3
+Werkzeug>=2.2,<3.1
+# face_recognition is installed separately (see README) to avoid pip
+# trying to build dlib from source on Windows. We use the dlib-bin
+# precompiled wheel + `pip install face_recognition --no-deps`.
+opencv-python>=4.6
+numpy>=1.23
+Pillow>=9.0
+# face_recognition_models still imports pkg_resources, which setuptools
+# removed in 81.0. Pin setuptools below that.
+setuptools<81
