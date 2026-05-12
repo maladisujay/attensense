@@ -1,8 +1,6 @@
 # Attensense
 
-**Attensense** is a fully local, full-stack facial recognition attendance management system for educators. It runs entirely on your own machine — no cloud, no external APIs, no auth — and a professor can register their students with a single webcam photo, then run a live attendance session where students are automatically marked present as they appear in front of the camera.
-
-> Portfolio project. Designed to demonstrate full-stack engineering across a React frontend, a Flask REST API, a relational data model, real-time webcam streaming, and on-device computer vision.
+**Attensense** is a fully local, full-stack facial recognition attendance management system for educators. It runs entirely on your own machine... no cloud, no external APIs, no auth, and a professor can register their students with a single webcam photo, then run a live attendance session where students are automatically marked present as they appear in front of the camera.
 
 ---
 
